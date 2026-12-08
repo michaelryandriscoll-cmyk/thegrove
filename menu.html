@@ -40,7 +40,7 @@
   <div class="wrap inner">
     <div class="eyebrow">Made fresh, every order</div>
     <h1>The full menu</h1>
-    <p>Smoothies, bowls, coffee, and breakfast — made fresh, same menu at both Hamburg and East Aurora.</p>
+    <p>Hamburg and East Aurora each have their own menu. Pick your location below.</p>
   </div>
 </section>
 
@@ -54,8 +54,231 @@
   </div>
 </section>
 
+<section class="wrap loc-switch-wrap">
+  <div class="loc-switch" role="tablist" aria-label="Choose a location menu">
+    <button type="button" class="loc-tab active" data-menu="hamburg" role="tab">
+      <b>Hamburg</b><span>266 Buffalo St</span>
+    </button>
+    <button type="button" class="loc-tab" data-menu="east-aurora" role="tab">
+      <b>East Aurora</b><span>33 Elm St</span>
+    </button>
+  </div>
+  <p class="loc-switch-note">Each Grove has its own menu and prices. Pick a location to see what's on it.</p>
+</section>
+
+<div class="loc-menu" id="menu-hamburg" data-menu="hamburg">
 <section class="wrap" style="padding-bottom:10px;">
-  <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+  <div class="menu-jump">
+    <a href="#h-smoothies" class="tag tag-pink">Smoothies</a>
+    <a href="#h-yogurt" class="tag tag-green">Greek Yogurt Bowls</a>
+    <a href="#h-create" class="tag tag-pink">Create Your Own</a>
+    <a href="#h-toast" class="tag tag-green">Toast</a>
+    <a href="#h-warmups" class="tag tag-pink">Warm-Ups</a>
+    <a href="#h-coffee-smoothies" class="tag tag-green">Coffee Smoothies</a>
+    <a href="#h-coffee-tea" class="tag tag-pink">Coffee + Tea</a>
+    <a href="#h-grab-go" class="tag tag-green">Grab &amp; Go</a>
+  </div>
+</section>
+
+<section class="menu-section section-pad" id="h-smoothies" style="padding-top:30px;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Small $6.50 &middot; Large $8.00</div>
+      <h2>Smoothies</h2>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Strawberry Banana Acai</div><div class="desc">Strawberries, banana, acai, agave, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Green Pineapple</div><div class="desc">Spinach, kale, pineapple, banana, maca root, agave, coconut milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Blueberry Matcha</div><div class="desc">Blueberries, banana, matcha, cinnamon, turmeric, raw honey, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Golden Turmeric</div><div class="desc">Turmeric, pineapple, ginger, banana, pink salt, raw honey, coconut milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Mocha Bean</div><div class="desc">Coffee grounds, avocado, chocolate protein, cinnamon, coconut oil, almond butter, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">PB + Jelly Protein</div><div class="desc">Peanut butter, strawberries, banana, pea protein, pink salt, agave, almond milk</div></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Berry Strong</div><div class="desc">Strawberries, blueberries, vanilla protein, banana, flaxseed, agave, coconut milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Chocolate Almond Protein</div><div class="desc">Almond butter, chocolate protein, banana, cinnamon, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Birthday Cake</div><div class="desc">Almond butter, Greek yogurt, vanilla protein, natural sprinkles, pink salt, banana, agave, coconut milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Peanut Butter Cup</div><div class="desc">Raw cacao, peanut butter, banana, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Cinnamon Crunch</div><div class="desc">Dates, almond butter, cinnamon, pink salt, banana, coconut milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Cookies N Cream</div><div class="desc">Dates, cacao nibs, vanilla protein, Greek yogurt, banana, coconut milk</div></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Creamy Avocado</div><div class="desc">Avocado, banana, vanilla, agave, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Chia Berry Parfait</div><div class="desc">Blueberries, strawberries, oats, chia seeds, acai, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Avocado Mango</div><div class="desc">Avocado, mango, spinach, chia seeds, agave, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Strawberry Shortcake</div><div class="desc">Strawberries, cashew, banana, pea protein, maple syrup, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Green Delight</div><div class="desc">Spinach, strawberries, cucumber, banana, flaxseed, moringa, coconut milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Keto Avocado</div><div class="desc">Avocado, spinach, ginger, turmeric, coconut milk</div></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Green Ginger</div><div class="desc">Spinach, avocado, lime, cucumber, spirulina, ginger, H2O</div></div></div>
+        <div class="menu-item"><div><div class="name">PB + Superfood</div><div class="desc">Peanut butter, spinach, avocado, lucuma, maca, coconut milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Lemon Blueberry Detox</div><div class="desc">Lemon, blueberries, banana, avocado, ginger, H2O</div></div></div>
+        <div class="menu-item"><div><div class="name">Blue Magic</div><div class="desc">Blueberries, blue spirulina, banana, vanilla protein, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Spicy Ashwagandha</div><div class="desc">Ashwagandha, chai, cayenne, nutmeg, cinnamon, pink salt, banana, coconut milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Cacao Moringa</div><div class="desc">Cacao, avocado, moringa, chocolate protein, cashew, almond milk</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave wave-white" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 C240,10 480,50 720,32 C960,14 1200,44 1440,26 L1440,60 L0,60 Z"></path></svg>
+
+<section class="section-pad" id="h-yogurt" style="padding-top:60px;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Small $7.00 &middot; Large $8.50</div>
+      <h2>Greek Yogurt Bowls</h2>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Berry Bowl</div><div class="desc">Greek yogurt, granola, blueberries, strawberries, raspberries, agave</div></div></div>
+        <div class="menu-item"><div><div class="name">Maple Bowl</div><div class="desc">Greek yogurt, granola, walnuts, banana, maple syrup</div></div></div>
+        <div class="menu-item"><div><div class="name">Chocolate Strawberry Bowl</div><div class="desc">Greek yogurt, granola, cacao nibs, strawberries, raw honey</div></div></div>
+        <div class="menu-item"><div><div class="name">Matcha Bowl</div><div class="desc">Greek yogurt, granola, matcha, banana, strawberries, almonds, coconut, chia seeds, raw honey</div></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Peanut Butter Bowl</div><div class="desc">Greek yogurt, granola, peanut butter, cacao nibs, banana, blueberries, raw honey</div></div></div>
+        <div class="menu-item"><div><div class="name">Tropical Bowl</div><div class="desc">Greek yogurt, granola, pineapple, mango, coconut, agave</div></div></div>
+        <div class="menu-item"><div><div class="name">Apple Jacks Bowl</div><div class="desc">Greek yogurt, granola, apple slices, cinnamon, almond butter, maple syrup</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-section section-pad" id="h-create">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Small $8 &middot; Large $10</div>
+      <h2>Create Your Own</h2>
+      <p>Smoothie and açaí bowls.</p>
+    </div>
+    <div class="order-steps" style="margin-top:0;">
+      <div class="order-step">
+        <div class="num">1</div>
+        <h4>Choose any smoothie or açaí</h4>
+        <p>Pick any smoothie from the smoothie menu above.</p>
+      </div>
+      <div class="order-step">
+        <div class="num">2</div>
+        <h4>Choose up to 6 toppings</h4>
+        <p>Blueberries, strawberries, raspberries, pineapple, avocado, banana, mango, cacao nibs, chia seeds, flaxseed, coconut, walnuts, almonds, cranberries, peanut butter, almond butter, raw cacao, whey protein, turmeric, spirulina, raisins.</p>
+      </div>
+      <div class="order-step">
+        <div class="num">3</div>
+        <h4>Drizzle one on top</h4>
+        <p>Raw honey, raw agave, or maple syrup.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="h-toast" style="padding-top:60px;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">2 pieces &middot; $6</div>
+      <h2>Toast</h2>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Avocado Toast</div><div class="desc">Avocado, spice seasoning, sprouted bread</div></div></div>
+        <div class="menu-item"><div><div class="name">Peanut Butter Toast</div><div class="desc">Peanut butter, banana, chia seeds, raw honey, sprouted bread</div></div></div>
+        <div class="menu-item"><div><div class="name">Maple Toast</div><div class="desc">Almond butter, apple slices, maple syrup, sprouted bread</div></div></div>
+        <div class="menu-item"><div><div class="name">Chocolate Strawberry Toast</div><div class="desc">Strawberries, chia seeds, cacao, raw honey, sprouted bread</div></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">PB + Jelly Toast</div><div class="desc">Peanut butter, strawberries, chia seeds, raw agave, sprouted bread</div></div></div>
+        <div class="menu-item"><div><div class="name">Yogurt Parfait Toast</div><div class="desc">Strawberries, blueberries, chia seeds, Greek yogurt, sprouted bread</div></div></div>
+        <div class="menu-item"><div><div class="name">Cottage Toast</div><div class="desc">Cottage cheese, apple slices, raw honey, sprouted bread</div></div></div>
+        <div class="menu-item"><div><div class="name">Cucumber + Hummus Toast</div><div class="desc">Cucumbers, hummus, olive oil, pink salt, sprouted bread</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-section section-pad" id="h-warmups">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Small $5 &middot; Large $7</div>
+      <h2>Smoothie Warm-Ups</h2>
+      <p>Smoothies served hot. Perfect for a colder day.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Apple Pie</div><div class="desc">Apple, GF oats, cinnamon, nutmeg, maple syrup, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Hot Cocoa</div><div class="desc">Raw cacao, avocado, almond butter, whey protein, maple syrup</div></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Banana Bread</div><div class="desc">Banana, walnuts, flax, chia, ginger, dates, cinnamon, agave, almond milk</div></div></div>
+        <div class="menu-item"><div><div class="name">Chai Pear</div><div class="desc">Pear, chai, cinnamon, raw honey, pea protein</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="h-coffee-smoothies" style="padding-top:60px;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Small $6.50 &middot; Large $8.00</div>
+      <h2>Coffee Smoothies</h2>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Vanilla Cafe</div><div class="desc">Iced coffee, almond butter, banana, vanilla protein</div></div></div>
+        <div class="menu-item"><div><div class="name">Peanut Butter Cafe</div><div class="desc">Iced coffee, peanut butter, banana, chocolate protein</div></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Mocha Cafe</div><div class="desc">Iced coffee, cacao, gluten-free oats, avocado, chocolate protein</div></div></div>
+        <div class="menu-item"><div><div class="name">Cinnamon Cafe</div><div class="desc">Iced coffee, cinnamon, avocado, maple, vanilla protein</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-section section-pad" id="h-coffee-tea">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Small $3 &middot; Large $4</div>
+      <h2>Coffee + Tea</h2>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Organic Coffee</div><div class="desc">Nicaragua organic Paraiso beans</div></div></div>
+        <div class="menu-item"><div><div class="name">Paleo Coffee</div><div class="desc">Organic coffee, grass-fed butter, coconut oil</div></div></div>
+        <div class="menu-item"><div><div class="name">Cocoa Coffee</div><div class="desc">Organic coffee, coconut oil, cacao, raw honey</div></div></div>
+        <div class="menu-item"><div><div class="name">Chai Tea Latte (hot or cold)</div><div class="desc">Black tea, almond milk, cardamom, cinnamon, raw honey</div></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Golden Coffee</div><div class="desc">Organic coffee, coconut oil, raw honey, turmeric, cinnamon, vanilla extract</div></div></div>
+        <div class="menu-item"><div><div class="name">Golden Tea</div><div class="desc">Matcha, coconut oil, raw honey, turmeric, cinnamon, vanilla</div></div></div>
+        <div class="menu-item"><div><div class="name">Iced Green Tea Latte</div><div class="desc">Matcha, almond milk, raw agave, lime</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="h-grab-go" style="padding-top:60px;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Selection varies by availability</div>
+      <h2>Grab &amp; Go</h2>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-item"><div><div class="name">Energy balls</div><div class="desc">Almond Joy, peanut butter oatmeal</div></div></div>
+        <div class="menu-item"><div><div class="name">Healthy snacks</div><div class="desc">Fruit and grain bars, gummies, trail mix, protein baked goods</div></div></div>
+        <div class="menu-item"><div><div class="name">Seasonal soups</div><div class="desc">Soups based on seasonal ingredients</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<div class="loc-menu" id="menu-east-aurora" data-menu="east-aurora" hidden>
+<section class="wrap" style="padding-bottom:10px;">
+  <div class="menu-jump">
     <a href="#smoothies" class="tag tag-pink">Smoothies</a>
     <a href="#juice" class="tag tag-green">Cold-Pressed Juice</a>
     <a href="#build-a-bowl" class="tag tag-pink">Build a Bowl</a>
@@ -280,9 +503,11 @@
         <div class="menu-item"><div><div class="name">Vanilla</div><div class="desc">Vanilla whey, agave, almond milk</div></div></div>
       </div>
     </div>
-    <div class="menu-note">Full menu transcribed from The Grove's printed menu (updated Oct 2026). Let me know if anything's changed since.</div>
+    <div class="menu-note">East Aurora menu, transcribed from The Grove's printed menu (updated Oct 2026).</div>
   </div>
 </section>
+
+</div>
 
 <div class="cta-strip">
   <h2>Ready to order?</h2>
